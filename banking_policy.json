@@ -1,0 +1,14 @@
+{
+    "authorized_accounts": [
+        {
+            "acc_id": "ACC-77",
+            "owner": "Adib",
+            "security": {"max_transfer": 5000, "active_hours": [9, 17], "whitelist": [101, 202]}
+        },
+        {
+            "acc_id": "ACC-88",
+            "owner": "Zack",
+            "security": {"max_transfer": 1000, "active_hours": [0, 23], "whitelist": [505]}
+        }
+    ]
+}
